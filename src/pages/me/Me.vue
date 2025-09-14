@@ -9,7 +9,7 @@
             @click="$nav('/me/edit-userinfo')"
           >
             <Icon icon="ri:edit-fill" />
-            <span>编辑资料</span>
+            <span>添加朋友</span>
           </div>
           <transition name="fade">
             <div class="center" v-if="floatShowName">
@@ -94,7 +94,7 @@
                     <span>粉丝</span>
                   </div>
                 </div>
-                <div class="button" @click="$nav('/people/find-acquaintance')">添加朋友</div>
+                <div class="button" @click="$nav('/people/find-acquaintance')">编辑主页</div>
               </div>
               <div class="signature" @click="$nav('/me/edit-userinfo-item', { type: 3 })">
                 <template v-if="!userinfo.signature">
@@ -145,7 +145,7 @@
           <Indicator
             name="videoList"
             tabStyleWidth="25%"
-            :tabTexts="['作品', '私密', '喜欢', '收藏']"
+            :tabTexts="['作品', '推荐', '收藏', '喜欢']"
             v-model:active-index="contentIndex"
           >
           </Indicator>
